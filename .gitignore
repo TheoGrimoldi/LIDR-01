@@ -1,0 +1,9 @@
+# Entorno virtual de Python
+venv/
+
+# Variables de entorno (NUNCA subir la API key a GitHub)
+.env
+
+# Cache de Python
+__pycache__/
+*.pyc
